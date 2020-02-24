@@ -1,4 +1,4 @@
-# Welcome to the GO ML-system engineering project
+# GO ML-system engineering project
 
 > We aim to empower data engineering teams to build highly scalable, resilient data engineering platforms with a focus on AI/ML heavy workflows in Go! 
 
