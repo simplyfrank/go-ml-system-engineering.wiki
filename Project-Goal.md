@@ -1,4 +1,4 @@
-# GO ML-system engineering project
+# Architect high-performance Data Engineering Systems in GO
 
 > We aim to empower data engineering teams to build highly scalable, resilient data engineering platforms with a focus on AI/ML heavy workflows in Go! 
 
